@@ -33,6 +33,17 @@ Antigravity「草墨石砚 / 幽林深色」配色，移植到 Orca，含 app �
 
 `tokenColors` 的 scope 结构与官方 `stablyai.orca-github-vscode-theme` 完全一致，只换色值。
 
+编辑器 tab 栏另有 6 个派生 token 覆盖（Orca 默认从 `--foreground` / `--card` 混合出来，中性灰会跟主题脱节）：
+
+| token | Meadow | Forest Night | 作用 |
+|---|---|---|---|
+| `--tab-bar` | `#E6EDE5` | `#1A2620` | tab 栏容器底色（默认 `--card`，会漏出白色顶条） |
+| `--tab-inactive` | `#E6EDE5` | `#1A2620` | 未选中 tab 底色（默认 `foreground 8% + card`） |
+| `--tab-active` | `#FCFEFB` | `#1E2823` | 选中 tab 底色（默认跟随 `--tab-bar`） |
+| `--tab-active-indicator` | `#386B4B` | `#469155` | 选中 tab 底部 2px ink 线（默认 `--foreground`，即黑线） |
+| `--tab-status-ink` | `#386B4B` | `#469155` | 状态 ink 线 |
+| `--workspace-tab-row-height` | `36px` | `36px` | tab 行高 |
+
 ## 视觉验证与限制
 
 用「应用主题 + 终端主题」两处设置都切到本插件后，实测各区域（1668×956 窗口截屏 + 像素统计算法）：

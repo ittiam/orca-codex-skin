@@ -14,14 +14,20 @@
     "--input": "#243029",
     "--sidebar": "#112820",
     "--sidebar-border": "#20372F",
-    "--foreground": "#EAF3EF",
+    "--foreground": "#CBD8CE",
     "--popover-foreground": "#EAF3EF",
     "--primary-foreground": "#FDFDFD",
     "--secondary-foreground": "#E5E5E5",
     "--muted-foreground": "#D3DBD4",
     "--accent-foreground": "#EAF3EF",
     "--ring": "#5CB870",
-    "--sidebar-foreground": "#EAF3EF"
+    "--sidebar-foreground": "#EAF3EF",
+    "--tab-active-indicator": "#469155",
+    "--tab-inactive": "#1A2620",
+    "--workspace-tab-row-height": "36px",
+    "--tab-status-ink": "#469155",
+    "--tab-bar": "#1A2620",
+    "--tab-active": "#1E2823"
   },
   "tokenColors": [
     {
