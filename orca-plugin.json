@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 2,
+  "id": "meadow-forest-night",
+  "name": "Meadow & Forest Night",
+  "version": "1.0.0",
+  "description": "Antigravity 的草墨石砚（日间）与幽林深色（夜间）配色，含终端主题。",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "meadow",
+        "title": "草墨石砚 Meadow",
+        "path": "themes/meadow.json"
+      },
+      {
+        "id": "forest-night",
+        "title": "幽林深色 Forest Night",
+        "path": "themes/forest-night.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "meadow",
+        "title": "草墨石砚 Meadow",
+        "path": "terminal/meadow.json"
+      },
+      {
+        "id": "forest-night",
+        "title": "幽林深色 Forest Night",
+        "path": "terminal/forest-night.json"
+      }
+    ]
+  }
+}

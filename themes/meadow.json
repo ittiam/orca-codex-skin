@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "base": "light",
+  "tokens": {
+    "--background": "#F4F7F2",
+    "--editor-surface": "#FCFEFB",
+    "--card": "#FCFEFB",
+    "--popover": "#FCFEFB",
+    "--primary": "#386B4B",
+    "--secondary": "#DFE6DF",
+    "--muted": "#EFF4ED",
+    "--accent": "#EEF4EF",
+    "--border": "#C9D6C9",
+    "--input": "#C9D6C9",
+    "--sidebar": "#EBF0EA",
+    "--sidebar-border": "#D4DCD4",
+    "--foreground": "#141614",
+    "--popover-foreground": "#141614",
+    "--primary-foreground": "#FDFDFD",
+    "--secondary-foreground": "#2C322D",
+    "--muted-foreground": "#5C635D",
+    "--accent-foreground": "#141614",
+    "--ring": "#386B4B",
+    "--sidebar-foreground": "#1E221F"
+  },
+  "tokenColors": [
+    {
+      "scope": ["comment", "punctuation.definition.comment", "string.comment"],
+      "settings": { "foreground": "#6E766F", "fontStyle": "italic" }
+    },
+    {
+      "scope": ["constant.other.placeholder", "constant.character", "keyword", "storage", "storage.type", "punctuation.section.embedded"],
+      "settings": { "foreground": "#256847" }
+    },
+    {
+      "scope": ["constant", "variable.other.constant", "variable.other.enummember", "variable.language", "entity", "support", "meta.property-name", "support.constant", "support.variable", "meta.module-reference", "markup.inline.raw", "meta.diff.header", "meta.output"],
+      "settings": { "foreground": "#685094" }
+    },
+    {
+      "scope": ["entity.name.constant", "variable.parameter.function", "meta.jsx.children", "meta.block", "meta.tag.attributes", "meta.object.member", "meta.embedded.expression", "storage.modifier.package", "storage.modifier.import", "storage.type.java", "variable.other"],
+      "settings": { "foreground": "#1C211D" }
+    },
+    {
+      "scope": ["entity.name", "meta.export.default", "meta.definition.variable", "variable", "punctuation.definition.list.begin.markdown", "markup.changed", "punctuation.definition.changed"],
+      "settings": { "foreground": "#8F5B24" }
+    },
+    {
+      "scope": ["entity.name.function"],
+      "settings": { "foreground": "#2B629E" }
+    },
+    {
+      "scope": ["entity.name.tag", "support.class.component", "support.type.property-name.json", "markup.quote", "markup.inserted", "meta.diff.header.to-file", "punctuation.definition.inserted"],
+      "settings": { "foreground": "#2B6E57" }
+    },
+    {
+      "scope": ["string", "source.regexp", "string.regexp", "string.regexp.character-class", "constant.other.reference.link", "string.other.link"],
+      "settings": { "foreground": "#357A42" }
+    },
+    {
+      "scope": ["invalid.broken", "invalid.deprecated", "invalid.illegal", "invalid.unimplemented"],
+      "settings": { "foreground": "#C0442F", "fontStyle": "italic" }
+    },
+    {
+      "scope": ["carriage-return"],
+      "settings": { "foreground": "#9EA69E", "fontStyle": "italic underline" }
+    },
+    {
+      "scope": ["message.error", "markup.deleted", "meta.diff.header.from-file", "punctuation.definition.deleted", "brackethighlighter.unmatched"],
+      "settings": { "foreground": "#C0442F" }
+    },
+    {
+      "scope": ["markup.heading", "meta.separator"],
+      "settings": { "foreground": "#2B629E", "fontStyle": "bold" }
+    },
+    {
+      "scope": ["markup.italic"],
+      "settings": { "foreground": "#1C211D", "fontStyle": "italic" }
+    },
+    {
+      "scope": ["markup.bold"],
+      "settings": { "foreground": "#1C211D", "fontStyle": "bold" }
+    },
+    {
+      "scope": ["markup.underline"],
+      "settings": { "fontStyle": "underline" }
+    },
+    {
+      "scope": ["markup.strikethrough"],
+      "settings": { "fontStyle": "strikethrough" }
+    },
+    {
+      "scope": ["markup.ignored", "markup.untracked"],
+      "settings": { "foreground": "#9EA69E" }
+    },
+    {
+      "scope": ["meta.diff.range"],
+      "settings": { "foreground": "#685094", "fontStyle": "bold" }
+    },
+    {
+      "scope": ["brackethighlighter.tag", "brackethighlighter.curly", "brackethighlighter.round", "brackethighlighter.square", "brackethighlighter.angle", "brackethighlighter.quote"],
+      "settings": { "foreground": "#6E766F" }
+    }
+  ]
+}
