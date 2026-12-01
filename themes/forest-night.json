@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "base": "dark",
   "tokens": {
-    "--background": "#082614",
-    "--editor-surface": "#082614",
+    "--background": "#062610",
+    "--editor-surface": "#062610",
     "--card": "#1B3C2D",
     "--popover": "#1B3C2D",
     "--primary": "#469155",

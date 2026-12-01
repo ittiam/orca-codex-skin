@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "meadow-forest-night",
   "name": "Meadow & Forest Night",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "description": "Antigravity 的草墨石砚（日间）与幽林深色（夜间）配色，含终端主题。",
   "engines": {
     "orca": ">=1.4.246"
