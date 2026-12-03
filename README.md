@@ -11,6 +11,15 @@ Antigravity「草墨石砚 / 幽林深色」配色，移植到 Orca，含 app �
 
 设置 → 外观 → 主题，选「草墨石砚 Meadow」或「幽林深色 Forest Night」；终端主题在终端设置里单独选。
 
+## 对话输入框补丁
+
+Orca 的主题 token 白名单不包含 `--chat-composer-*`，因此 `install.ps1` 会调用 `patch-orca-chat.ps1`，直接给实际加载的 `app.asar.unpacked/.../client-*.css` 追加覆盖：
+
+- 失焦：边线 `#469155`（Forest Night 主绿），底色 `#16291D`
+- 聚焦：边线提亮到 `#5CB870`（Forest Night ring），并加 `2px` 半透明绿 `outline`，偏移 `2px`
+
+Orca 会按 `app.asar` 头里的 `integrity` 校验 unpacked CSS；脚本写完后会同步该哈希，避免出现「文件已改、页面仍加载旧缓存」。Orca 升级会替换 `app.asar` 和 CSS 文件名，升级后重新执行 `install.ps1`（或单独执行 `patch-orca-chat.ps1`），再按提示 `Ctrl+R` 重载窗口。
+
 ## 色值来源
 
 界面 token 取自 Antigravity 皮肤变量（`user/custom.css` 的 meadow / forest-night 块），语法色取自上游皮肤的 `--syntax-*`：

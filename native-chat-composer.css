@@ -1,0 +1,15 @@
+/* meadow-forest-night:chat-composer:start
+   Orca 的主题 token 白名单不包含 --chat-composer-*，这里只覆盖对话输入框本体：
+   边线用主题主绿，底色比画布提亮一档，避免输入框和背景糊在一起。
+   聚焦时边线提亮到 --ring，并加一圈外描边；Orca 自身也用 focus-within
+   控制输入框内部工具栏，沿用同一触发条件。 */
+.dark [data-native-chat-root] .native-chat-composer-card {
+  border-color: #469155;
+  background-color: #16291D;
+}
+.dark [data-native-chat-root] .native-chat-composer-card:focus-within {
+  border-color: #5CB870;
+  outline: 2px solid color-mix(in srgb, #5CB870 45%, transparent);
+  outline-offset: 2px;
+}
+/* meadow-forest-night:chat-composer:end */

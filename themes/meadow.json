@@ -24,8 +24,6 @@
     "--sidebar-foreground": "#1E221F",
     "--tab-active-indicator": "#386B4B",
     "--tab-inactive": "#E6EDE5",
-    "--workspace-tab-row-height": "36px",
-    "--tab-status-ink": "#386B4B",
     "--tab-bar": "#E6EDE5",
     "--tab-active": "#FCFEFB"
   },

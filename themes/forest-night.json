@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "base": "dark",
   "tokens": {
-    "--background": "#062610",
-    "--editor-surface": "#062610",
+    "--background": "#021509",
+    "--editor-surface": "#021509",
     "--card": "#1B3C2D",
     "--popover": "#1B3C2D",
     "--primary": "#469155",
@@ -24,8 +24,6 @@
     "--sidebar-foreground": "#EAF3EF",
     "--tab-active-indicator": "#469155",
     "--tab-inactive": "#1B3C2D",
-    "--workspace-tab-row-height": "36px",
-    "--tab-status-ink": "#469155",
     "--tab-bar": "#1B3C2D",
     "--tab-active": "#1F4433"
   },

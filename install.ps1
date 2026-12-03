@@ -13,5 +13,7 @@ if ($LASTEXITCODE -ne 0 -and $out -notmatch 'Nothing changed') { throw '安装�
 
 & $orca plugin dev reload 2>&1 | ForEach-Object { Write-Host $_ }
 
+& (Join-Path $PSScriptRoot 'patch-orca-chat.ps1')
+
 Write-Host ''
 Write-Host '完成。到 设置 → 外观 → 主题 选「草墨石砚」「幽林深色」，终端主题在 设置 → 终端 → 主题 选同名项。' -ForegroundColor Green
